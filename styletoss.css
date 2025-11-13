@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Pacifico&family=Rampart+One&display=swap');
+
+
+/*positionner le header*/
+h1{
+    font-size: xx-large;
+    font-family:'Segoe UI', Tahoma, Verdana, sans-serif;
+    margin : 0px;
+    padding: auto;
+    
+}
+
+.aa{
+    padding-top: 0px;
+    margin-top: 10px;
+    background-image: url(top.png);
+    width: 1340px;
+    height: 600px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 2.5em;
+
+}
+
+#oopp{
+    color: blue;
+    font-size: 8em;
+    padding: 0px;
+    font-family: "Dancing Script",cursive;
+    margin-top: 0px;
+    padding-top: 0px;
+    font-family: "Rampart One", sans-serif;
+}
+
+#ppoo{
+    color: blue;
+    font-family: "Dancing Script",cursive;
+    font-size: 3em;
+    padding-top: 0px;
+    margin-bottom: 100%;
+  }
+
+
+header h1,small{
+    color: orange;
+}
+header nav{
+    display:flex;
+    justify-content: flex-end;
+    gap: 10px;
+    text-decoration: none;
+    background-color: orange;
+    margin-top: 1%;
+    border-radius: 10px;
+    
+}
+
+header nav a{
+    text-decoration: none;
+    margin: 10px;
+    padding-right: 10px;
+    margin-left: 60px;
+}
+
+.essai{
+    background-color: orange;
+    height: 200px;
+    width: 400px;
+    display: inline-block;
+    margin-right: 38px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    border-radius: 20px;
+    float: left;
+}
+
+.essai p{
+    width: 150px;
+}
+
+/* .top {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 70px;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    border-radius: 10px;
+    width: 100%;
+
+} */
+
+/* .opp,p{
+    text-align: left;
+    
+
+
+} */
+
+/* #dd {
+    background-color: orange;
+    width: 150px;
+    opacity: 80%;
+    border-radius: 10px;
+}  */
+ 
+ #tto{
+    padding-top: 50px;
+    padding-bottom: 0px;
+} 
+
+#ee{
+    margin-top: 100px;
+    margin-bottom: 100px;
+    background-color: orange;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.button{
+    background-color: orange;
+    text-decoration: none;
+    border-radius: 10px;
+    
+}
+
+.color{
+    background-color: orange;
+    border-radius: 10px;
+    margin-top: 8px;
+
+}
+
+#rech{
+    border-radius: 10px;
+}
+
+.marquee{
+    font-size: 2em;
+}
+
+
+.ad{
+    height: 200px;
+    width: 400px;
+    display: inline-block;
+    margin-left: 38px;
+    border-radius: 20px;
+    float: left;
+    margin-bottom: 60px;
+}
+
+.vidéo {
+    margin-top: 50px;
+    margin-left: 50px;
+}
+
+.homme{
+    display: inline-block;
+    float: left;
+    border-radius: 15px;
+    position: relative;
+    bottom: 110px;
+    left: 202px; ;
+    right: 0px; ;
+    margin: 0px;
+    padding: 0px;
+}
+
+.footer{
+    background-color: blue;
+    border-radius: 10px;
+    text-align: center;
+    height: 250px;
+    text-decoration: orange;
+}
+
+.qqq{
+    display: flex;
+    float: inline-end;
+    text-align: center;
+}
+
+.text{
+text-align: center;
+}
+
+.cooll{
+    background-color: orange;
+    border-radius: 15rem;
+}
+
+.logo{
+    margin-left: 100px;
+}
+
+.logoa{
+    margin-left: 100px;
+    text-align: center;
+}
+
+#para{
+    font-size: 1.5rem;
+}
+
+.form{
+    text-align: center;
+}
+
+.tableau{
+    display: flex;
+    justify-content: center;
+}
+
+.pai{
+    margin-top:50px ;
+}
+
+
+
+
+
+
